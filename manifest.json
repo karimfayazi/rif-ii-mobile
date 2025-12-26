@@ -1,0 +1,17 @@
+
+{
+  "short_name": "RIF-II Mobile",
+  "name": "RIF-II SQL Mobile Portal",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/2748/2748558.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#006400",
+  "background_color": "#ffffff"
+}

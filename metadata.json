@@ -1,0 +1,7 @@
+{
+  "name": "RIF-II Mobile Portal",
+  "description": "Native-ready mobile interface for the RIF-II SQL Management system, optimized for Capacitor deployment.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

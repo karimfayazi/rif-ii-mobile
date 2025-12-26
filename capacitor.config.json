@@ -1,0 +1,9 @@
+
+{
+  "appId": "com.rifiiorg.portal",
+  "appName": "RIF-II Portal",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  }
+}
